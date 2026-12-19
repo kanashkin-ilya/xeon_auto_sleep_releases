@@ -1,6 +1,6 @@
 # Xeon Auto Sleep 1.3.1
 
-[Скачать установщик для Windows](https://raw.githubusercontent.com/kanashkin-ilya/xeon_auto_sleep_releases/main/download/XeonAutoSleep-1.3.1-Setup.exe)
+[Скачать установщик для Windows](https://raw.githubusercontent.com/kanashkin-ilya/xeon_auto_sleep_releases/main/download/XeonAutoSleep-1.3.1-Setup.exe?sha256=6CF5B9CF54AB4D83199256BC09F14DFF0159716936681E80759F62F5B553F786)
 
 Таймер сна для Windows 10 (1809 и новее) и Windows 11 с .NET Framework 4.8. Во время просмотра видео, полноэкранных игр, загрузки файлов или высокой нагрузки ЦП приложение может приостанавливать таймер.
 
@@ -12,4 +12,4 @@
 
 Установщик без цифровой подписи. SHA-256 версии 1.3.1
 
-`09E670049C607C22CE33E03FFD89BA26953EDFCADDE31E3340B5F12328AD780D`
+`6CF5B9CF54AB4D83199256BC09F14DFF0159716936681E80759F62F5B553F786`
